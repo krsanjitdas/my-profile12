@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alex Morgan — Senior Frontend Developer. A professional CV showcasing experience, skills, and projects.">
+  <title>Alex Morgan | Senior Frontend Developer — CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Site Header / Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Go to top">
+        <span class="brand-mark" aria-hidden="true">AM</span>
+        <span class="brand-name">Alex Morgan</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#experience">Experience</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link nav-link--cta" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero / Profile Section -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="hero-orb hero-orb--1"></span>
+        <span class="hero-orb hero-orb--2"></span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Available for new opportunities
+          </p>
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">Alex <span class="text-accent">Morgan</span></h1>
+          <p class="hero-title">Senior Frontend Developer</p>
+          <p class="hero-summary">
+            I craft accessible, performant, and beautiful web experiences. With 7+ years of
+            hands-on experience, I turn complex ideas into intuitive interfaces that people
+            love to use.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="download-cv" type="button">
+              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+                <path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v2h14v-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Download CV
+            </button>
+            <a class="btn btn-secondary" href="#contact">
+              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+                <path d="M21 8l-9 6-9-6m0 0v10h18V8M3 8l9-5 9 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Get in touch
+            </a>
+          </div>
+
+          <ul class="hero-meta" aria-label="Quick contact details">
+            <li class="meta-item">
+              <span class="meta-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.7" stroke="currentColor" stroke-width="1.6"/></svg>
+              </span>
+              <span>San Francisco, CA</span>
+            </li>
+            <li class="meta-item">
+              <span class="meta-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m4 7 8 7 8-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+              <a href="mailto:alex.morgan@example.com">alex.morgan@example.com</a>
+            </li>
+            <li class="meta-item">
+              <span class="meta-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M8 3 6 7l3 2c1 2 2.5 3.5 4.5 4.5l2-3 4 2-1 3c-.4 1.2-1.6 2-2.9 1.8-6.2-.8-11.1-5.7-11.9-11.9C3.5 4.6 4.3 3.4 5.5 3L8 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              </span>
+              <a href="tel:+15551234567">(555) 123-4567</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-card">
+            <div class="profile-avatar" aria-hidden="true">
+              <svg viewBox="0 0 280 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Portrait illustration">
+                <defs>
+                  <linearGradient id="avatarBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#dcefe9;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#b9d9cf;stop-opacity:1" />
+                  </linearGradient>
+                  <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" style="stop-color:#2f6f62;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#1f4f46;stop-opacity:1" />
+                  </linearGradient>
+                </defs>
+                <rect width="280" height="280" rx="32" fill="url(#avatarBg)"/>
+                <circle cx="140" cy="118" r="52" fill="#f2d6c2"/>
+                <path d="M92 108c4-30 24-50 52-50s46 18 50 48c-10 6-28 10-52 10s-40-3-50-8Z" fill="#5a3e2b"/>
+                <circle cx="124" cy="124" r="4" fill="#3a2f2a"/>
+                <circle cx="156" cy="124" r="4" fill="#3a2f2a"/>
+                <path d="M128 146c8 6 16 6 24 0" stroke="#9a6a5a" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <path d="M70 280c5-52 35-78 70-78s65 26 70 78" fill="url(#shirtGrad)"/>
+                <circle cx="210" cy="70" r="28" fill="#f6f4ef" opacity="0.9"/>
+                <path d="M200 70l7 7 13-15" stroke="#2f6f62" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="profile-card-body">
+              <p class="profile-name">Alex Morgan</p>
+              <p class="profile-role">Frontend Developer &amp; UI Enthusiast</p>
+              <div class="profile-stats">
+                <div class="stat">
+                  <span class="stat-number">7+</span>
+                  <span class="stat-label">Years Exp.</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-number">30+</span>
+                  <span class="stat-label">Projects</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-number">12</span>
+                  <span class="stat-label">Happy Clients</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Scroll to about section">
+        <span>Scroll</span>
+        <svg width="16" height="24" viewBox="0 0 16 24" fill="none" aria-hidden="true"><path d="M8 4v14m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-alt" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>About me</p>
+          <h2 class="section-title" id="about-heading">Design-minded developer with a <span class="text-accent">passion for craft</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="lead">
+              I'm a frontend developer based in San Francisco who believes the best digital products
+              are built at the intersection of thoughtful design and clean engineering.
+            </p>
+            <p>
+              Over the past seven years, I've helped startups and established companies ship
+              products that are fast, accessible, and delightful to use. I enjoy collaborating
+              closely with designers and product teams, translating ideas into polished,
+              maintainable code.
+            </p>
+            <p>
+              When I'm not coding, you'll find me exploring coffee shops, reading about design
+              systems, or contributing to open-source projects that make the web a more inclusive place.
+            </p>
+            <div class="about-signature">
+              <div class="signature-mark" aria-hidden="true">
+                <svg width="180" height="56" viewBox="0 0 180 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M8 38c10-2 18-10 24-20 2 10-2 24 6 24 10 0 18-18 26-26-4 12-6 26 4 26 12 0 22-20 30-28-2 10-4 24 6 26 14 2 30-10 44-14 10-2 18 0 24 4" stroke="#2f6f62" stroke-width="2.4" stroke-linecap="round"/>
+                  <path d="M118 44c10 2 22 2 34-2" stroke="#2f6f62" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <p class="signature-label">Alex Morgan</p>
+            </div>
+          </div>
+          <div class="about-details">
+            <div class="details-card">
+              <h3 class="details-title">Personal Details</h3>
+              <dl class="details-list">
+                <div class="details-row">
+                  <dt>Name</dt>
+                  <dd>Alex Morgan</dd>
+                </div>
+                <div class="details-row">
+                  <dt>Location</dt>
+                  <dd>San Francisco, California</dd>
+                </div>
+                <div class="details-row">
+                  <dt>Email</dt>
+                  <dd><a href="mailto:alex.morgan@example.com">alex.morgan@example.com</a></dd>
+                </div>
+                <div class="details-row">
+                  <dt>Phone</dt>
+                  <dd><a href="tel:+15551234567">(555) 123-4567</a></dd>
+                </div>
+                <div class="details-row">
+                  <dt>Languages</dt>
+                  <dd>English (Native), Spanish (Conversational)</dd>
+                </div>
+                <div class="details-row">
+                  <dt>Availability</dt>
+                  <dd><span class="status-pill"><span class="status-dot" aria-hidden="true"></span>Open to work</span></dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header section-header--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Experience</p>
+            <h2 class="section-title" id="experience-heading">A track record of <span class="text-accent">meaningful work</span></h2>
+          </div>
+          <p class="section-lead">From early-stage startups to growing product teams, I've built interfaces that balance user needs with business goals.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <p class="timeline-date">2022 — Present</p>
+                  <h3 class="timeline-role">Senior Frontend Developer</h3>
+                  <p class="timeline-company">
+                    <span class="company-name">Brightwave Studio</span>
+                    <span class="company-location">San Francisco, CA</span>
+                  </p>
+                </div>
+                <span class="timeline-badge">Current</span>
+              </div>
+              <p class="timeline-desc">
+                Lead the frontend architecture for a suite of B2B SaaS products used by over 50,000 customers worldwide.
+              </p>
+              <ul class="timeline-list">
+                <li>Rebuilt the core dashboard using a component-driven approach, reducing page load time by <strong>40%</strong>.</li>
+                <li>Established an accessible design system adopted across 4 product teams.</li>
+                <li>Mentored 3 junior developers and introduced code review practices that improved team velocity.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">React</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Design Systems</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <p class="timeline-date">2019 — 2022</p>
+                  <h3 class="timeline-role">Frontend Developer</h3>
+                  <p class="timeline-company">
+                    <span class="company-name">Pixel &amp; Co.</span>
+                    <span class="company-location">Oakland, CA</span>
+                  </p>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Developed responsive web applications for clients in e-commerce, healthcare, and education sectors.
+              </p>
+              <ul class="timeline-list">
+                <li>Delivered 15+ client projects from concept to launch, consistently meeting deadlines and quality standards.</li>
+                <li>Collaborated with designers to implement pixel-perfect, mobile-first interfaces.</li>
+                <li>Improved site accessibility scores to WCAG AA compliance across key client products.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">Vue.js</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">SCSS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <p class="timeline-date">2017 — 2019</p>
+                  <h3 class="timeline-role">Junior Web Developer</h3>
+                  <p class="timeline-company">
+                    <span class="company-name">Greenleaf Media</span>
+                    <span class="company-location">Sacramento, CA</span>
+                  </p>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Started my career building and maintaining marketing websites and internal tools for a creative agency.
+              </p>
+              <ul class="timeline-list">
+                <li>Built responsive landing pages and email templates that supported major marketing campaigns.</li>
+                <li>Learned the fundamentals of web performance, SEO, and cross-browser compatibility.</li>
+                <li>Worked closely with senior developers to grow my skills in modern JavaScript and CSS.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">WordPress</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header section-header--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Skills</p>
+            <h2 class="section-title" id="skills-heading">The tools and technologies I <span class="text-accent">work with</span></h2>
+          </div>
+          <p class="section-lead">A balanced mix of technical expertise and collaborative skills that help me build great products with great teams.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M8 9 5 12l3 3M16 9l3 3-3 3M13 7l-2 10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Frontend Development</h3>
+                <p class="skill-card-sub">Building robust, scalable interfaces</p>
+              </div>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar">
+                <div class="skill-bar-top">
+                  <span>HTML5 &amp; Semantic CSS</span>
+                  <span class="skill-bar-value">95%</span>
+                </div>
+                <div class="skill-bar-track" aria-hidden="true"><span class="skill-bar-fill" data-level="95"></span></div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-top">
+                  <span>JavaScript / TypeScript</span>
+                  <span class="skill-bar-value">92%</span>
+                </div>
+                <div class="skill-bar-track" aria-hidden="true"><span class="skill-bar-fill" data-level="92"></span></div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-top">
+                  <span>React &amp; Next.js</span>
+                  <span class="skill-bar-value">90%</span>
+                </div>
+                <div class="skill-bar-track" aria-hidden="true"><span class="skill-bar-fill" data-level="90"></span></div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-top">
+                  <span>Vue.js</span>
+                  <span class="skill-bar-value">82%</span>
+                </div>
+                <div class="skill-bar-track" aria-hidden="true"><span class="skill-bar-fill" data-level="82"></span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3v3m0 12v3M4.2 7.2l2.1 1.2m11.4 7.2 2.1 1.2M3 12h3m12 0h3M4.2 16.8l2.1-1.2m11.4-7.2 2.1-1.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.7"/></svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Design &amp; Quality</h3>
+                <p class="skill-card-sub">Crafting thoughtful user experiences</p>
+              </div>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar">
+                <div class="skill-bar-top">
+                  <span>Responsive &amp; Mobile-First Design</span>
+                  <span class="skill-bar-value">95%</span>
+                </div>
+                <div class="skill-bar-track" aria-hidden="true"><span class="skill-bar-fill" data-level="95"></span></div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-top">
+                  <span>Web Accessibility (WCAG)</span>
+                  <span class="skill-bar-value">90%</span>
+                </div>
+                <div class="skill-bar-track" aria-hidden="true"><span class="skill-bar-fill" data-level="90"></span></div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-top">
+                  <span>UI/UX &amp; Prototyping (Figma)</span>
+                  <span class="skill-bar-value">85%</span>
+                </div>
+                <div class="skill-bar-track" aria-hidden="true"><span class="skill-bar-fill" data-level="85"></span></div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-top">
+                  <span>Performance Optimization</span>
+                  <span class="skill-bar-value">88%</span>
+                </div>
+                <div class="skill-bar-track" aria-hidden="true"><span class="skill-bar-fill" data-level="88"></span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-card skill-card--tags">
+            <div class="skill-card-header">
+              <div class="skill-card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="m7 8 4-4 4 4M7 16l4 4 4-4M3 12h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Tools &amp; Workflow</h3>
+                <p class="skill-card-sub">The ecosystem I use every day</p>
+              </div>
+            </div>
+            <ul class="skill-tags" aria-label="Tools and technologies">
+              <li class="skill-tag">Git &amp; GitHub</li>
+              <li class="skill-tag">REST APIs</li>
+              <li class="skill-tag">Node.js</li>
+              <li class="skill-tag">Vite / Webpack</li>
+              <li class="skill-tag">Jest</li>
+              <li class="skill-tag">Tailwind CSS</li>
+              <li class="skill-tag">Sass/SCSS</li>
+              <li class="skill-tag">CI/CD</li>
+              <li class="skill-tag">Agile / Scrum</li>
+              <li class="skill-tag">Jira</li>
+            </ul>
+            <p class="skill-note">I value clean code, thoughtful documentation, and a smooth developer experience just as much as the final product.</p>
+          </div>
+
+          <div class="skill-card skill-card--tags">
+            <div class="skill-card-header">
+              <div class="skill-card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M17 20v-1a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.7"/><path d="M23 20v-1a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Professional Skills</h3>
+                <p class="skill-card-sub">How I collaborate and lead</p>
+              </div>
+            </div>
+            <ul class="skill-tags" aria-label="Professional skills">
+              <li class="skill-tag">Cross-functional Collaboration</li>
+              <li class="skill-tag">Mentoring</li>
+              <li class="skill-tag">Problem Solving</li>
+              <li class="skill-tag">Communication</li>
+              <li class="skill-tag">Attention to Detail</li>
+              <li class="skill-tag">Time Management</li>
+              <li class="skill-tag">Design Thinking</li>
+              <li class="skill-tag">Stakeholder Presentations</li>
+            </ul>
+            <p class="skill-note">I enjoy working in environments where curiosity is encouraged and good ideas can come from anywhere.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header section-header--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Projects</p>
+            <h2 class="section-title" id="projects-heading">Selected work I'm <span class="text-accent">proud of</span></h2>
+          </div>
+          <p class="section-lead">A few highlights that showcase my approach to building useful, user-friendly digital products.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 19h16M6 16V9m6 7V5m6 11v-7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </div>
+              <span class="project-label">Web App</span>
+            </div>
+            <h3 class="project-title">Project Atlas</h3>
+            <p class="project-desc">
+              A data-rich analytics dashboard that helps product teams track KPIs in real time. I led the frontend build, focusing on clarity, speed, and an intuitive information hierarchy.
+            </p>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>D3.js</li>
+            </ul>
+            <div class="project-footer">
+              <span class="project-meta">Role: Lead Frontend Developer</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3 4 7l8 4 8-4-8-4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m4 12 8 4 8-4M4 17l8 4 8-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span class="project-label">Design System</span>
+            </div>
+            <h3 class="project-title">Bloom UI</h3>
+            <p class="project-desc">
+              A reusable component library built to unify the look and feel of multiple products. It improved consistency across teams and cut UI development time significantly.
+            </p>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li>Storybook</li>
+              <li>CSS</li>
+              <li>Accessibility</li>
+            </ul>
+            <div class="project-footer">
+              <span class="project-meta">Role: Creator &amp; Maintainer</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 8h12M6 12h8M6 16h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><rect x="3" y="4" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.7"/></svg>
+              </div>
+              <span class="project-label">Website</span>
+            </div>
+            <h3 class="project-title">Harbor Portfolio</h3>
+            <p class="project-desc">
+              A responsive portfolio website for a creative studio, designed to showcase their work with elegance. Built with performance and storytelling in mind, achieving a 98 Lighthouse score.
+            </p>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li>HTML/CSS</li>
+              <li>JavaScript</li>
+              <li>Animation</li>
+            </ul>
+            <div class="project-footer">
+              <span class="project-meta">Role: Frontend Developer</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section section-alt" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Education</p>
+          <h2 class="section-title" id="education-heading">The foundation behind <span class="text-accent">my work</span></h2>
+        </div>
+
+        <div class="education-layout">
+          <article class="education-card education-card--main">
+            <p class="edu-badge">Bachelor's Degree</p>
+            <h3 class="edu-degree">B.S. in Computer Science</h3>
+            <p class="edu-school">University of California, Davis</p>
+            <p class="edu-date">2013 — 2017</p>
+            <p class="edu-desc">
+              Built a strong foundation in computer science fundamentals while discovering a passion for human-computer interaction and web technologies.
+            </p>
+            <ul class="edu-highlights">
+              <li>Graduated with Honors (GPA: 3.7/4.0)</li>
+              <li>Relevant coursework: Human-Computer Interaction, Web Development, Data Structures, Software Engineering</li>
+              <li>Teaching Assistant for Introduction to Web Programming</li>
+            </ul>
+          </article>
+
+          <article class="education-card">
+            <h3 class="cert-title">Certifications &amp; Learning</h3>
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/></svg>
+                </div>
+                <div>
+                  <p class="cert-name">Professional Frontend Developer</p>
+                  <p class="cert-meta">Meta &middot; 2021</p>
+                </div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/></svg>
+                </div>
+                <div>
+                  <p class="cert-name">Web Accessibility Specialist</p>
+                  <p class="cert-meta">IAAP &middot; 2022</p>
+                </div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/></svg>
+                </div>
+                <div>
+                  <p class="cert-name">Google UX Design Certificate</p>
+                  <p class="cert-meta">Google &middot; 2023</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header section-header--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Contact</p>
+            <h2 class="section-title" id="contact-heading">Let's build something <span class="text-accent">great together</span></h2>
+          </div>
+          <p class="section-lead">I'm open to full-time roles, freelance projects, and collaborations. Feel free to reach out.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <p class="contact-intro">
+              Whether you have a project in mind, a question, or just want to say hello, my inbox is always open. I'll do my best to get back to you!
+            </p>
+
+            <ul class="contact-list">
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m4 7 8 7 8-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                </span>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a class="contact-value" href="mailto:alex.morgan@example.com">alex.morgan@example.com</a>
+                </div>
+              </li>
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M8 3 6 7l3 2c1 2 2.5 3.5 4.5 4.5l2-3 4 2-1 3c-.4 1.2-1.6 2-2.9 1.8-6.2-.8-11.1-5.7-11.9-11.9C3.5 4.6 4.3 3.4 5.5 3L8 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                </span>
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <a class="contact-value" href="tel:+15551234567">(555) 123-4567</a>
+                </div>
+              </li>
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.7" stroke="currentColor" stroke-width="1.6"/></svg>
+                </span>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">San Francisco, California</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-socials" aria-label="Social links">
+              <a class="social-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9v9M6 6v.01M10 18v-5.5c0-1.5 1-2.5 2.5-2.5S15 11 15 12.5V18M10 9v9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </a>
+              <a class="social-link" href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 19c-4 1-4-2-5.5-2.5M14.5 21v-3.5c0-1 .1-1.4-.5-2 2 0 4-.5 4-4.5a3.5 3.5 0 0 0-1-2.5 3.2 3.2 0 0 0-.1-2.5S16.1 5.8 14.5 7a9.2 9.2 0 0 0-5 0C7.9 5.8 7.1 6 7.1 6a3.2 3.2 0 0 0-.1 2.5 3.5 3.5 0 0 0-1 2.5c0 4 2 4.5 4 4.5-.4.4-.6 1-.5 2V21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="social-link" href="https://dribbble.com/" target="_blank" rel="noopener noreferrer" aria-label="Dribbble profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/><path d="M4.5 9.5c4.5 1 10.5.5 14.5-2M8 19.5c2-4 5.5-7.5 10.5-9M10 4.2c2.5 2.8 4.5 6.2 5.5 11.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="name">Your name</label>
+                  <input type="text" id="name" name="name" autocomplete="name" placeholder="Jane Smith" required>
+                </div>
+                <div class="form-field">
+                  <label for="email">Email address</label>
+                  <input type="email" id="email" name="email" autocomplete="email" placeholder="jane@example.com" required>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Project inquiry" required>
+              </div>
+              <div class="form-field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me a bit about your project or opportunity..." required></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">
+                  <span>Send message</span>
+                  <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <p class="form-note">This demo form opens your email app.</p>
+              </div>
+              <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">AM</span>
+        <div>
+          <p class="footer-name">Alex Morgan</p>
+          <p class="footer-tagline">Senior Frontend Developer</p>
+        </div>
+      </div>
+      <div class="footer-right">
+        <ul class="footer-links" aria-label="Footer navigation">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <p class="footer-copy">&copy; <span id="footer-year"></span> Alex Morgan. <span>Designed &amp; built with care.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
