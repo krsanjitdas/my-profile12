@@ -1,432 +1,289 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Seren — A sanctuary for mindful living. Discover a place where nature, design, and stillness come together.">
-  <title>Seren — A Sanctuary for Mindful Living</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Curriculum Vitae of Sanjit Kr Das — Senior DevOps Engineer & Cloud Architect specializing in cloud infrastructure, Kubernetes, CI/CD and platform engineering." />
+  <title>Sanjit Kr Das — Sr. DevOps &amp; Cloud Architect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <!-- Navigation -->
-  <header class="site-header" id="site-header">
-    <nav class="nav container">
-      <a class="brand" href="#home" aria-label="Seren home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 2C12 2 14.5 7 14.5 10.5C14.5 12.9853 13.3807 14 12 14C10.6193 14 9.5 12.9853 9.5 10.5C9.5 7 12 2 12 2Z" fill="currentColor" fill-opacity="0.9"/>
-            <path d="M5 14.5C7.5 12 10 12.5 12 14.5C14 12.5 16.5 12 19 14.5C19 18.0899 15.866 21 12 21C8.13401 21 5 18.0899 5 14.5Z" fill="currentColor" fill-opacity="0.55"/>
-          </svg>
-        </span>
-        <span class="brand-name">Seren</span>
-      </a>
 
-      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
-        <span></span><span></span>
-      </button>
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="siteHeader">
+    <a href="#top" class="brand">
+      <span class="brand-mark">SD</span>
+      <span class="brand-text">Sanjit Kr Das</span>
+    </a>
 
-      <div class="nav-menu" id="nav-menu">
-        <ul class="nav-links">
-          <li><a class="nav-link" href="#philosophy">Philosophy</a></li>
-          <li><a class="nav-link" href="#experiences">Experiences</a></li>
-          <li><a class="nav-link" href="#retreat">The Retreat</a></li>
-          <li><a class="nav-link" href="#stories">Stories</a></li>
-        </ul>
-        <a class="btn btn-small btn-header" href="#visit">Plan your visit</a>
-      </div>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#education" class="nav-link">Education</a>
     </nav>
+
+    <button class="print-btn" id="printBtn" type="button" title="Print / Save as PDF">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 15h12v6H6z"/></svg>
+      <span>Resume</span>
+    </button>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </header>
 
-  <main id="home">
-    <!-- Hero -->
-    <section class="hero" aria-label="Introduction">
-      <div class="hero-media" aria-hidden="true">
-        <img class="hero-image" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=2070&auto=format&fit=crop" alt="" fetchpriority="high" decoding="async">
-        <div class="hero-overlay"></div>
-      </div>
-      <div class="hero-inner container">
-        <p class="eyebrow hero-eyebrow reveal">
-          <span class="eyebrow-line" aria-hidden="true"></span>
-          <span>A sanctuary for mindful living</span>
-        </p>
-        <h1 class="hero-title reveal">
-          <span class="hero-title-line">Find your</span>
-          <span class="hero-title-line italic">stillness.</span>
-        </h1>
-        <p class="hero-lead reveal">
-          Nestled between forest and sea, Seren is a place to slow down, 
-          breathe deeply, and return to what matters most.
-        </p>
-        <div class="hero-actions reveal">
-          <a class="btn btn-primary" href="#visit">
-            <span>Begin your journey</span>
-            <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
-          <a class="btn btn-ghost-light" href="#philosophy">Discover more</a>
-        </div>
-      </div>
-      <div class="hero-scroll" aria-hidden="true">
-        <span class="hero-scroll-label">Scroll</span>
-        <span class="hero-scroll-line"></span>
-      </div>
-      <div class="hero-bottom container" aria-hidden="true">
-        <div class="hero-coordinates">
-          <span>43.7696° N, 11.2558° E</span>
-          <span class="dot"></span>
-          <span>Tuscany, Italy</span>
-        </div>
-      </div>
-    </section>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-avatar" aria-hidden="true">SD</div>
 
-    <!-- Philosophy / About -->
-    <section class="section section-philosophy" id="philosophy" aria-labelledby="philosophy-heading">
-      <div class="container philosophy-grid">
-        <div class="philosophy-media reveal">
-          <div class="philosophy-image-wrap">
-            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1200&auto=format&fit=crop" alt="Sunlight filtering through a lush green forest canopy" class="philosophy-image" loading="lazy">
-          </div>
-          <div class="philosophy-note">
-            <p class="philosophy-note-number">01</p>
-            <p class="philosophy-note-text">The art of<br>slow living</p>
-          </div>
-        </div>
-        <div class="philosophy-content reveal">
-          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Our Philosophy</span></p>
-          <h2 class="section-heading" id="philosophy-heading">
-            A quieter way <br><span class="italic">of being.</span>
-          </h2>
-          <p class="lead-text">
-            We believe beauty lives in the unhurried moments &mdash; the warmth of 
-            morning light, the scent of wild herbs, the gentle rhythm of nature.
-          </p>
-          <p class="body-text">
-            Seren was born from a simple idea: that the most meaningful experiences 
-            are often the quietest. Here, every detail is designed to help you 
-            reconnect with yourself and the world around you. No noise. No rush. 
-            Just space to breathe.
-          </p>
-          <div class="signature-block">
-            <div class="signature-marks" aria-hidden="true">
-              <span class="signature-line"></span>
-            </div>
-            <div class="signature-text">
-              <p class="signature-name">Elena Moreau</p>
-              <p class="signature-title">Founder &amp; Curator</p>
-            </div>
-          </div>
-          <div class="philosophy-stats">
-            <div class="stat">
-              <p class="stat-number">12</p>
-              <p class="stat-label">Private suites</p>
-            </div>
-            <div class="stat">
-              <p class="stat-number">40<span class="stat-unit">ha</span></p>
-              <p class="stat-label">Of natural landscape</p>
-            </div>
-            <div class="stat">
-              <p class="stat-number">∞</p>
-              <p class="stat-label">Moments of calm</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+      <div class="hero-content">
+        <p class="hero-eyebrow"><span class="pulse-dot"></span> Available for new opportunities</p>
+        <h1>Sanjit Kr <span>Das</span></h1>
+        <p class="hero-title">Senior DevOps Engineer &amp; Cloud Architect</p>
+        <p class="hero-tagline">Designing scalable, secure and resilient cloud platforms. Automating everything from code to production.</p>
 
-    <!-- Experiences -->
-    <section class="section section-experiences" id="experiences" aria-labelledby="experiences-heading">
-      <div class="container">
-        <div class="section-header section-header-row reveal">
-          <div>
-            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>The Experiences</span></p>
-            <h2 class="section-heading" id="experiences-heading">
-              Crafted for the <span class="italic">senses.</span>
-            </h2>
-          </div>
-          <p class="section-header-lead">
-            Every experience at Seren is an invitation to pause, feel, and rediscover the beauty of presence.
-          </p>
-        </div>
+        <ul class="contact-list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 2l8 6 8-6"/></svg><a href="mailto:sanjit.das@example.com">sanjit.das@example.com</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+911234567890">+91 12345 67890</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Bengaluru, India</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><a href="#" target="_blank" rel="noopener">linkedin.com/in/sanjitkrdas</a></li>
+        </ul>
 
-        <div class="experiences-grid">
-          <article class="experience-card reveal">
-            <div class="experience-icon" aria-hidden="true">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M12 4C8 8 6 11.5 6 14.5C6 17.5376 8.68629 20 12 20C15.3137 20 18 17.5376 18 14.5C18 11.5 16 8 12 4Z" stroke="currentColor" stroke-width="1.2"/>
-                <path d="M9 15C9.5 16.5 10.5 17.5 12 18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <h3 class="experience-title">Nature Immersion</h3>
-            <p class="experience-text">Wander through ancient olive groves and forest trails. Let the landscape guide you back to your natural rhythm.</p>
-            <span class="experience-number" aria-hidden="true">01</span>
-          </article>
-
-          <article class="experience-card reveal">
-            <div class="experience-icon" aria-hidden="true">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M12 5V19M12 5C9 5 7 7.5 7 10C7 12.5 9 14 12 14M12 5C15 5 17 7.5 17 10C17 12.5 15 14 12 14M12 14V19M8 19H16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <h3 class="experience-title">Mindful Rituals</h3>
-            <p class="experience-text">From sunrise meditation to evening sound baths, our rituals are designed to nurture inner peace and clarity.</p>
-            <span class="experience-number" aria-hidden="true">02</span>
-          </article>
-
-          <article class="experience-card reveal">
-            <div class="experience-icon" aria-hidden="true">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M4 7H20M7 7V5M17 7V5M6 11H18M8 15H12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-                <path d="M5 7L6 19H18L19 7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <h3 class="experience-title">Seasonal Kitchen</h3>
-            <p class="experience-text">Honest, nourishing cuisine crafted from the garden and local farms. A celebration of flavour, simplicity, and season.</p>
-            <span class="experience-number" aria-hidden="true">03</span>
-          </article>
-
-          <article class="experience-card reveal">
-            <div class="experience-icon" aria-hidden="true">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M3 12C6 9 9 9 12 12C15 15 18 15 21 12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-                <path d="M3 16C6 13 9 13 12 16C15 19 18 19 21 16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
-                <path d="M3 8C6 5 9 5 12 8C15 11 18 11 21 8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
-              </svg>
-            </div>
-            <h3 class="experience-title">Restorative Waters</h3>
-            <p class="experience-text">Surrender to the warmth of our natural spring baths and open-air pools, surrounded by silence and sky.</p>
-            <span class="experience-number" aria-hidden="true">04</span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- The Retreat / Visual Quote -->
-    <section class="section-retreat" id="retreat" aria-label="The retreat">
-      <div class="retreat-visual">
-        <div class="retreat-media" aria-hidden="true">
-          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=2070&auto=format&fit=crop" alt="" class="retreat-image" loading="lazy">
-          <div class="retreat-overlay"></div>
-        </div>
-        <div class="retreat-content container reveal">
-          <p class="eyebrow eyebrow-light"><span class="eyebrow-line" aria-hidden="true"></span><span>The Retreat</span></p>
-          <blockquote class="retreat-quote">
-            <p>"In every walk with nature, one receives far more than he seeks."</p>
-          </blockquote>
-          <p class="retreat-quote-author">&mdash; John Muir</p>
+        <div class="hero-actions">
+          <a href="#experience" class="btn btn-primary">Explore Experience</a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
         </div>
       </div>
 
-      <div class="retreat-gallery container">
-        <div class="gallery-intro reveal">
-          <h2 class="section-heading section-heading-small">A place that feels <span class="italic">like a breath.</span></h2>
-          <p class="body-text">Tucked away in the Tuscan hills, Seren is a haven of light, texture, and natural beauty. Every corner invites you to linger a little longer.</p>
-        </div>
-        <div class="gallery-grid">
-          <figure class="gallery-item gallery-item-large reveal">
-            <div class="gallery-image-wrap">
-              <img src="https://images.unsplash.com/photo-1520984032042-162d526883e0?q=80&w=1200&auto=format&fit=crop" alt="Minimal interior with natural light and linen textures" class="gallery-image" loading="lazy">
-            </div>
-            <figcaption class="gallery-caption">
-              <span class="gallery-caption-index">01</span>
-              <span class="gallery-caption-text">The Suites</span>
-            </figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <div class="gallery-image-wrap">
-              <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?q=80&w=900&auto=format&fit=crop" alt="Golden sunrise over rolling countryside hills" class="gallery-image" loading="lazy">
-            </div>
-            <figcaption class="gallery-caption">
-              <span class="gallery-caption-index">02</span>
-              <span class="gallery-caption-text">The Landscape</span>
-            </figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <div class="gallery-image-wrap">
-              <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?q=80&w=900&auto=format&fit=crop" alt="Calm spa setting with natural elements and soft towels" class="gallery-image" loading="lazy">
-            </div>
-            <figcaption class="gallery-caption">
-              <span class="gallery-caption-index">03</span>
-              <span class="gallery-caption-text">The Spa</span>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- Stories / Testimonials -->
-    <section class="section section-stories" id="stories" aria-labelledby="stories-heading">
-      <div class="container stories-layout">
-        <div class="stories-intro reveal">
-          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Guest Stories</span></p>
-          <h2 class="section-heading" id="stories-heading">Words that <br><span class="italic">linger softly.</span></h2>
-          <p class="body-text">The most beautiful things our guests take home are not souvenirs, but feelings.</p>
-          <div class="testimonial-controls">
-            <button class="testimonial-btn" id="testimonial-prev" aria-label="Previous story">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M5 12L11 6M5 12L11 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-            <button class="testimonial-btn" id="testimonial-next" aria-label="Next story">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-          </div>
-        </div>
-
-        <div class="testimonial-card reveal" aria-live="polite">
-          <div class="testimonial-quote-mark" aria-hidden="true">“</div>
-          <div class="testimonial-viewport">
-            <div class="testimonial-slide is-active" data-slide="0">
-              <p class="testimonial-text">
-                Seren felt like an exhale I didn't know I was holding. The quiet, the light, the kindness in every detail &mdash; it stayed with me long after I left.
-              </p>
-              <div class="testimonial-author">
-                <p class="testimonial-name">Camille Laurent</p>
-                <p class="testimonial-meta">Paris, France</p>
-              </div>
-            </div>
-            <div class="testimonial-slide" data-slide="1">
-              <p class="testimonial-text">
-                A rare place where time seems to slow down. Every morning felt like a gift, and every evening a gentle return to myself.
-              </p>
-              <div class="testimonial-author">
-                <p class="testimonial-name">James Whitmore</p>
-                <p class="testimonial-meta">London, United Kingdom</p>
-              </div>
-            </div>
-            <div class="testimonial-slide" data-slide="2">
-              <p class="testimonial-text">
-                The beauty of Seren is not just in what you see, but in how it makes you feel. Calm, grounded, and completely at peace.
-              </p>
-              <div class="testimonial-author">
-                <p class="testimonial-name">Sofia Ricci</p>
-                <p class="testimonial-meta">Milan, Italy</p>
-              </div>
-            </div>
-          </div>
-          <div class="testimonial-pagination" aria-label="Testimonial position">
-            <span class="testimonial-index" id="testimonial-index">01</span>
-            <span class="testimonial-divider" aria-hidden="true"></span>
-            <span class="testimonial-total">03</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Visit / CTA -->
-    <section class="section section-visit" id="visit" aria-labelledby="visit-heading">
-      <div class="visit-media" aria-hidden="true">
-        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1932&auto=format&fit=crop" alt="" class="visit-image" loading="lazy">
-        <div class="visit-overlay"></div>
-      </div>
-      <div class="container visit-inner">
-        <div class="visit-content reveal">
-          <p class="eyebrow eyebrow-light"><span class="eyebrow-line" aria-hidden="true"></span><span>Plan Your Visit</span></p>
-          <h2 class="section-heading section-heading-light" id="visit-heading">
-            Your quiet place <br><span class="italic">is waiting.</span>
-          </h2>
-          <p class="visit-lead">
-            Let us help you craft a stay that feels personal, peaceful, and unforgettable. 
-            Reach out and begin your journey to stillness.
-          </p>
-          <div class="visit-details">
-            <div class="visit-detail">
-              <p class="visit-detail-label">Location</p>
-              <p class="visit-detail-value">Val d'Orcia, Tuscany, Italy</p>
-            </div>
-            <div class="visit-detail">
-              <p class="visit-detail-label">Email</p>
-              <p class="visit-detail-value"><a class="visit-link" href="mailto:hello@serenretreat.com">hello@serenretreat.com</a></p>
-            </div>
-            <div class="visit-detail">
-              <p class="visit-detail-label">Phone</p>
-              <p class="visit-detail-value"><a class="visit-link" href="tel:+390577123456">+39 0577 123 456</a></p>
-            </div>
-          </div>
-        </div>
-
-        <div class="visit-form-wrap reveal">
-          <form class="visit-form" id="inquiry-form" novalidate>
-            <p class="form-title">Request an invitation</p>
-            <p class="form-subtitle">Share a few details and we'll be in touch with you personally.</p>
-            
-            <div class="form-group">
-              <label for="name" class="form-label">Your name</label>
-              <input type="text" id="name" name="name" class="form-input" placeholder="Jane Doe" autocomplete="name" required>
-            </div>
-            <div class="form-group">
-              <label for="email" class="form-label">Email address</label>
-              <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" autocomplete="email" required>
-            </div>
-            <div class="form-group">
-              <label for="message" class="form-label">Your message <span class="form-optional">(optional)</span></label>
-              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell us about your ideal stay..." rows="4"></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary btn-form">
-              <span>Send inquiry</span>
-              <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </button>
-            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <div class="footer-brand-mark" aria-hidden="true">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12 2C12 2 14.5 7 14.5 10.5C14.5 12.9853 13.3807 14 12 14C10.6193 14 9.5 12.9853 9.5 10.5C9.5 7 12 2 12 2Z" fill="currentColor" fill-opacity="0.9"/>
-              <path d="M5 14.5C7.5 12 10 12.5 12 14.5C14 12.5 16.5 12 19 14.5C19 18.0899 15.866 21 12 21C8.13401 21 5 18.0899 5 14.5Z" fill="currentColor" fill-opacity="0.55"/>
-            </svg>
-          </div>
-          <p class="footer-brand-name">Seren</p>
-          <p class="footer-tagline">A sanctuary for mindful living.</p>
-        </div>
-
-        <div class="footer-nav">
-          <div class="footer-col">
-            <p class="footer-heading">Explore</p>
-            <ul class="footer-links">
-              <li><a href="#philosophy">Philosophy</a></li>
-              <li><a href="#experiences">Experiences</a></li>
-              <li><a href="#retreat">The Retreat</a></li>
-              <li><a href="#stories">Stories</a></li>
-            </ul>
-          </div>
-          <div class="footer-col">
-            <p class="footer-heading">Connect</p>
-            <ul class="footer-links">
-              <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-              <li><a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Pinterest</a></li>
-              <li><a href="mailto:hello@serenretreat.com">Email us</a></li>
-            </ul>
-          </div>
-          <div class="footer-col">
-            <p class="footer-heading">Visit</p>
-            <ul class="footer-links footer-links-plain">
-              <li>Val d'Orcia</li>
-              <li>Tuscany, Italy</li>
-              <li class="footer-spacer"><a href="tel:+390577123456">+39 0577 123 456</a></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p class="footer-copy">&copy; <span id="footer-year"></span> Seren Retreat. All rights reserved.</p>
-        <p class="footer-note">Crafted with care for the quiet moments.</p>
+      <div class="hero-stats" aria-label="Career at a glance">
+        <div class="stat"><strong data-count="12">0</strong><span>+ Years Experience</span></div>
+        <div class="stat"><strong data-count="40">0</strong><span>+ Cloud Projects</span></div>
+        <div class="stat"><strong data-count="99" data-suffix="%">0</strong><span>Platform Uptime</span></div>
+        <div class="stat"><strong data-count="8">0</strong><span>Certifications</span></div>
       </div>
     </div>
+  </section>
+
+  <!-- ============ MAIN CONTENT ============ -->
+  <div class="layout">
+
+    <!-- ---------- SIDEBAR ---------- -->
+    <aside class="sidebar">
+
+      <section class="card" id="skills">
+        <h2 class="card-title">Technical Skills</h2>
+
+        <div class="skill-group">
+          <h3>Cloud &amp; Platforms</h3>
+          <div class="tags">
+            <span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">GCP</span>
+            <span class="tag">Terraform</span><span class="tag">OpenStack</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Containers &amp; Orchestration</h3>
+          <div class="tags">
+            <span class="tag">Kubernetes</span><span class="tag">Docker</span><span class="tag">Helm</span>
+            <span class="tag">EKS / AKS / GKE</span><span class="tag">Istio</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>CI/CD &amp; Automation</h3>
+          <div class="tags">
+            <span class="tag">Jenkins</span><span class="tag">GitLab CI</span><span class="tag">GitHub Actions</span>
+            <span class="tag">ArgoCD</span><span class="tag">Ansible</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Observability &amp; Security</h3>
+          <div class="tags">
+            <span class="tag">Prometheus</span><span class="tag">Grafana</span><span class="tag">ELK Stack</span>
+            <span class="tag">Vault</span><span class="tag">Falco</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Languages &amp; Scripting</h3>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">Go</span><span class="tag">Bash</span>
+            <span class="tag">YAML</span><span class="tag">Java</span>
+          </div>
+        </div>
+
+        <div class="proficiency">
+          <h3>Core Proficiency</h3>
+          <div class="bar-row"><span>Cloud Architecture</span><div class="bar"><i data-level="95"></i></div></div>
+          <div class="bar-row"><span>Kubernetes / Containers</span><div class="bar"><i data-level="92"></i></div></div>
+          <div class="bar-row"><span>Infrastructure as Code</span><div class="bar"><i data-level="90"></i></div></div>
+          <div class="bar-row"><span>CI/CD Automation</span><div class="bar"><i data-level="88"></i></div></div>
+          <div class="bar-row"><span>Observability</span><div class="bar"><i data-level="85"></i></div></div>
+        </div>
+      </section>
+
+      <section class="card" id="education">
+        <h2 class="card-title">Education</h2>
+        <div class="edu-item">
+          <span class="edu-year">2011 – 2015</span>
+          <h3>B.Tech in Computer Science</h3>
+          <p>Techno India University, Kolkata</p>
+        </div>
+        <div class="edu-item">
+          <span class="edu-year">2009 – 2011</span>
+          <h3>Higher Secondary (XII)</h3>
+          <p>Central Board of Secondary Education</p>
+        </div>
+      </section>
+
+      <section class="card" id="certifications">
+        <h2 class="card-title">Certifications</h2>
+        <ul class="cert-list">
+          <li>AWS Certified Solutions Architect – Professional</li>
+          <li>Certified Kubernetes Administrator (CKA)</li>
+          <li>HashiCorp Certified: Terraform Associate</li>
+          <li>Azure Solutions Architect Expert (AZ-305)</li>
+          <li>Google Cloud Professional Cloud Architect</li>
+        </ul>
+      </section>
+
+      <section class="card" id="contact">
+        <h2 class="card-title">Let's Connect</h2>
+        <p class="side-note">Open to senior DevOps, platform engineering and cloud architecture roles.</p>
+        <a href="mailto:sanjit.das@example.com" class="btn btn-primary btn-full">Send an Email</a>
+      </section>
+
+    </aside>
+
+    <!-- ---------- MAIN ---------- -->
+    <main class="content">
+
+      <section class="card section" id="about">
+        <h2 class="section-title"><span class="section-icon">01</span> Professional Summary</h2>
+        <p class="lead">Senior DevOps Engineer &amp; Cloud Architect with <strong>12+ years</strong> of experience designing, automating and operating large-scale cloud infrastructure across AWS, Azure and GCP.</p>
+        <p>Proven track record of building highly available, cost-efficient platforms using Infrastructure as Code, Kubernetes and modern CI/CD pipelines. Passionate about developer experience, observability and shifting security left. I bridge the gap between development and operations to deliver software faster — without compromising reliability.</p>
+        <div class="highlight-grid">
+          <div class="highlight"><strong>70%</strong><span>Faster deployments</span></div>
+          <div class="highlight"><strong>60%</strong><span>Cost reduction</span></div>
+          <div class="highlight"><strong>99.99%</strong><span>Uptime achieved</span></div>
+        </div>
+      </section>
+
+      <section class="card section" id="experience">
+        <h2 class="section-title"><span class="section-icon">02</span> Work Experience</h2>
+        <div class="timeline">
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-head">
+              <div>
+                <h3>Principal DevOps &amp; Cloud Architect</h3>
+                <p class="company">Nexus Cloud Technologies</p>
+              </div>
+              <span class="period">2021 — Present</span>
+            </div>
+            <ul class="duties">
+              <li>Led the design of a multi-region AWS landing zone serving 200+ microservices with 99.99% availability.</li>
+              <li>Migrated legacy monoliths to Kubernetes (EKS), cutting deployment time from hours to minutes.</li>
+              <li>Implemented Terraform-based Infrastructure as Code adopted across 15 engineering teams.</li>
+              <li>Built a golden-path internal developer platform reducing onboarding time by 70%.</li>
+              <li>Established FinOps practices that lowered annual cloud spend by $1.2M.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-head">
+              <div>
+                <h3>Senior DevOps Engineer</h3>
+                <p class="company">Infosys Ltd.</p>
+              </div>
+              <span class="period">2017 — 2021</span>
+            </div>
+            <ul class="duties">
+              <li>Architected CI/CD pipelines with Jenkins, GitLab CI and ArgoCD for 50+ applications.</li>
+              <li>Deployed observability stack (Prometheus, Grafana, ELK) reducing MTTR by 45%.</li>
+              <li>Automated security scanning and compliance checks using Vault and Falco.</li>
+              <li>Mentored a team of 8 engineers and conducted DevOps training workshops.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-head">
+              <div>
+                <h3>Cloud / DevOps Engineer</h3>
+                <p class="company">Tech Mahindra</p>
+              </div>
+              <span class="period">2015 — 2017</span>
+            </div>
+            <ul class="duties">
+              <li>Built and maintained AWS infrastructure using CloudFormation and Ansible.</li>
+              <li>Containerized applications with Docker and orchestrated deployments.</li>
+              <li>Supported production operations, incident response and release management.</li>
+            </ul>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="card section" id="projects">
+        <h2 class="section-title"><span class="section-icon">03</span> Key Projects</h2>
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <div class="project-icon">☁</div>
+            <h3>Multi-Cloud Landing Zone</h3>
+            <p>Designed a secure, governed AWS &amp; Azure foundation with account vending, SSO, guardrails and centralized logging.</p>
+            <span class="project-tag">AWS · Azure · Terraform</span>
+          </article>
+
+          <article class="project-card">
+            <div class="project-icon">⎈</div>
+            <h3>Kubernetes Platform</h3>
+            <p>Built an EKS-based internal platform with Helm charts, autoscaling, service mesh and self-service namespaces.</p>
+            <span class="project-tag">Kubernetes · Istio · Helm</span>
+          </article>
+
+          <article class="project-card">
+            <div class="project-icon">⚙</div>
+            <h3>Zero-Downtime CI/CD</h3>
+            <p>Implemented GitOps pipelines with canary and blue-green deployments, reducing release failures drastically.</p>
+            <span class="project-tag">ArgoCD · GitHub Actions</span>
+          </article>
+
+          <article class="project-card">
+            <div class="project-icon">📊</div>
+            <h3>Observability Suite</h3>
+            <p>Unified metrics, logs and traces with SLO-based alerting, improving incident detection and response.</p>
+            <span class="project-tag">Prometheus · Grafana · ELK</span>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="card section" id="languages">
+        <h2 class="section-title"><span class="section-icon">04</span> Languages &amp; Interests</h2>
+        <p><strong>Languages:</strong> English, Hindi, Bengali</p>
+        <p><strong>Interests:</strong> Open-source contribution, cloud native community, technical writing, mentoring</p>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Sanjit Kr Das. Crafted with precision.</p>
+    <a href="#top" class="back-to-top">Back to top ↑</a>
   </footer>
 
-  <script src="script.js"></script>
 </body>
 </html>
