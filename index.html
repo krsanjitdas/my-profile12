@@ -3,701 +3,374 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Alex Morgan — Senior Frontend Developer. A professional CV showcasing experience, skills, and projects.">
-  <title>Alex Morgan | Senior Frontend Developer — CV</title>
+  <meta name="description" content="Seren — A sanctuary for mindful living. Discover a place where nature, design, and stillness come together.">
+  <title>Seren — A Sanctuary for Mindful Living</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Site Header / Navigation -->
+  <!-- Navigation -->
   <header class="site-header" id="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#home" aria-label="Go to top">
-        <span class="brand-mark" aria-hidden="true">AM</span>
-        <span class="brand-name">Alex Morgan</span>
+    <nav class="nav container">
+      <a class="brand" href="#home" aria-label="Seren home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C12 2 14.5 7 14.5 10.5C14.5 12.9853 13.3807 14 12 14C10.6193 14 9.5 12.9853 9.5 10.5C9.5 7 12 2 12 2Z" fill="currentColor" fill-opacity="0.9"/>
+            <path d="M5 14.5C7.5 12 10 12.5 12 14.5C14 12.5 16.5 12 19 14.5C19 18.0899 15.866 21 12 21C8.13401 21 5 18.0899 5 14.5Z" fill="currentColor" fill-opacity="0.55"/>
+          </svg>
+        </span>
+        <span class="brand-name">Seren</span>
       </a>
 
-      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
-        <span></span><span></span><span></span>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span>
       </button>
 
-      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
-        <ul class="nav-list">
-          <li><a class="nav-link" href="#about">About</a></li>
-          <li><a class="nav-link" href="#experience">Experience</a></li>
-          <li><a class="nav-link" href="#skills">Skills</a></li>
-          <li><a class="nav-link" href="#projects">Projects</a></li>
-          <li><a class="nav-link" href="#education">Education</a></li>
-          <li><a class="nav-link nav-link--cta" href="#contact">Contact</a></li>
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#philosophy">Philosophy</a></li>
+          <li><a class="nav-link" href="#experiences">Experiences</a></li>
+          <li><a class="nav-link" href="#retreat">The Retreat</a></li>
+          <li><a class="nav-link" href="#stories">Stories</a></li>
         </ul>
-      </nav>
-    </div>
+        <a class="btn btn-small btn-header" href="#visit">Plan your visit</a>
+      </div>
+    </nav>
   </header>
 
   <main id="home">
-    <!-- Hero / Profile Section -->
+    <!-- Hero -->
     <section class="hero" aria-label="Introduction">
-      <div class="hero-bg" aria-hidden="true">
-        <span class="hero-orb hero-orb--1"></span>
-        <span class="hero-orb hero-orb--2"></span>
+      <div class="hero-media" aria-hidden="true">
+        <img class="hero-image" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=2070&auto=format&fit=crop" alt="" fetchpriority="high" decoding="async">
+        <div class="hero-overlay"></div>
       </div>
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <p class="eyebrow hero-eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            Available for new opportunities
+      <div class="hero-inner container">
+        <p class="eyebrow hero-eyebrow reveal">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span>A sanctuary for mindful living</span>
+        </p>
+        <h1 class="hero-title reveal">
+          <span class="hero-title-line">Find your</span>
+          <span class="hero-title-line italic">stillness.</span>
+        </h1>
+        <p class="hero-lead reveal">
+          Nestled between forest and sea, Seren is a place to slow down, 
+          breathe deeply, and return to what matters most.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#visit">
+            <span>Begin your journey</span>
+            <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="btn btn-ghost-light" href="#philosophy">Discover more</a>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="hero-scroll-label">Scroll</span>
+        <span class="hero-scroll-line"></span>
+      </div>
+      <div class="hero-bottom container" aria-hidden="true">
+        <div class="hero-coordinates">
+          <span>43.7696° N, 11.2558° E</span>
+          <span class="dot"></span>
+          <span>Tuscany, Italy</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy / About -->
+    <section class="section section-philosophy" id="philosophy" aria-labelledby="philosophy-heading">
+      <div class="container philosophy-grid">
+        <div class="philosophy-media reveal">
+          <div class="philosophy-image-wrap">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1200&auto=format&fit=crop" alt="Sunlight filtering through a lush green forest canopy" class="philosophy-image" loading="lazy">
+          </div>
+          <div class="philosophy-note">
+            <p class="philosophy-note-number">01</p>
+            <p class="philosophy-note-text">The art of<br>slow living</p>
+          </div>
+        </div>
+        <div class="philosophy-content reveal">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Our Philosophy</span></p>
+          <h2 class="section-heading" id="philosophy-heading">
+            A quieter way <br><span class="italic">of being.</span>
+          </h2>
+          <p class="lead-text">
+            We believe beauty lives in the unhurried moments &mdash; the warmth of 
+            morning light, the scent of wild herbs, the gentle rhythm of nature.
           </p>
-          <p class="hero-greeting">Hello, I'm</p>
-          <h1 class="hero-name">Alex <span class="text-accent">Morgan</span></h1>
-          <p class="hero-title">Senior Frontend Developer</p>
-          <p class="hero-summary">
-            I craft accessible, performant, and beautiful web experiences. With 7+ years of
-            hands-on experience, I turn complex ideas into intuitive interfaces that people
-            love to use.
+          <p class="body-text">
+            Seren was born from a simple idea: that the most meaningful experiences 
+            are often the quietest. Here, every detail is designed to help you 
+            reconnect with yourself and the world around you. No noise. No rush. 
+            Just space to breathe.
           </p>
-          <div class="hero-actions">
-            <button class="btn btn-primary" id="download-cv" type="button">
-              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
-                <path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v2h14v-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <div class="signature-block">
+            <div class="signature-marks" aria-hidden="true">
+              <span class="signature-line"></span>
+            </div>
+            <div class="signature-text">
+              <p class="signature-name">Elena Moreau</p>
+              <p class="signature-title">Founder &amp; Curator</p>
+            </div>
+          </div>
+          <div class="philosophy-stats">
+            <div class="stat">
+              <p class="stat-number">12</p>
+              <p class="stat-label">Private suites</p>
+            </div>
+            <div class="stat">
+              <p class="stat-number">40<span class="stat-unit">ha</span></p>
+              <p class="stat-label">Of natural landscape</p>
+            </div>
+            <div class="stat">
+              <p class="stat-number">∞</p>
+              <p class="stat-label">Moments of calm</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiences -->
+    <section class="section section-experiences" id="experiences" aria-labelledby="experiences-heading">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>The Experiences</span></p>
+            <h2 class="section-heading" id="experiences-heading">
+              Crafted for the <span class="italic">senses.</span>
+            </h2>
+          </div>
+          <p class="section-header-lead">
+            Every experience at Seren is an invitation to pause, feel, and rediscover the beauty of presence.
+          </p>
+        </div>
+
+        <div class="experiences-grid">
+          <article class="experience-card reveal">
+            <div class="experience-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 4C8 8 6 11.5 6 14.5C6 17.5376 8.68629 20 12 20C15.3137 20 18 17.5376 18 14.5C18 11.5 16 8 12 4Z" stroke="currentColor" stroke-width="1.2"/>
+                <path d="M9 15C9.5 16.5 10.5 17.5 12 18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
               </svg>
-              Download CV
+            </div>
+            <h3 class="experience-title">Nature Immersion</h3>
+            <p class="experience-text">Wander through ancient olive groves and forest trails. Let the landscape guide you back to your natural rhythm.</p>
+            <span class="experience-number" aria-hidden="true">01</span>
+          </article>
+
+          <article class="experience-card reveal">
+            <div class="experience-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 5V19M12 5C9 5 7 7.5 7 10C7 12.5 9 14 12 14M12 5C15 5 17 7.5 17 10C17 12.5 15 14 12 14M12 14V19M8 19H16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="experience-title">Mindful Rituals</h3>
+            <p class="experience-text">From sunrise meditation to evening sound baths, our rituals are designed to nurture inner peace and clarity.</p>
+            <span class="experience-number" aria-hidden="true">02</span>
+          </article>
+
+          <article class="experience-card reveal">
+            <div class="experience-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 7H20M7 7V5M17 7V5M6 11H18M8 15H12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                <path d="M5 7L6 19H18L19 7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="experience-title">Seasonal Kitchen</h3>
+            <p class="experience-text">Honest, nourishing cuisine crafted from the garden and local farms. A celebration of flavour, simplicity, and season.</p>
+            <span class="experience-number" aria-hidden="true">03</span>
+          </article>
+
+          <article class="experience-card reveal">
+            <div class="experience-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3 12C6 9 9 9 12 12C15 15 18 15 21 12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                <path d="M3 16C6 13 9 13 12 16C15 19 18 19 21 16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+                <path d="M3 8C6 5 9 5 12 8C15 11 18 11 21 8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+              </svg>
+            </div>
+            <h3 class="experience-title">Restorative Waters</h3>
+            <p class="experience-text">Surrender to the warmth of our natural spring baths and open-air pools, surrounded by silence and sky.</p>
+            <span class="experience-number" aria-hidden="true">04</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Retreat / Visual Quote -->
+    <section class="section-retreat" id="retreat" aria-label="The retreat">
+      <div class="retreat-visual">
+        <div class="retreat-media" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=2070&auto=format&fit=crop" alt="" class="retreat-image" loading="lazy">
+          <div class="retreat-overlay"></div>
+        </div>
+        <div class="retreat-content container reveal">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-line" aria-hidden="true"></span><span>The Retreat</span></p>
+          <blockquote class="retreat-quote">
+            <p>"In every walk with nature, one receives far more than he seeks."</p>
+          </blockquote>
+          <p class="retreat-quote-author">&mdash; John Muir</p>
+        </div>
+      </div>
+
+      <div class="retreat-gallery container">
+        <div class="gallery-intro reveal">
+          <h2 class="section-heading section-heading-small">A place that feels <span class="italic">like a breath.</span></h2>
+          <p class="body-text">Tucked away in the Tuscan hills, Seren is a haven of light, texture, and natural beauty. Every corner invites you to linger a little longer.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item-large reveal">
+            <div class="gallery-image-wrap">
+              <img src="https://images.unsplash.com/photo-1520984032042-162d526883e0?q=80&w=1200&auto=format&fit=crop" alt="Minimal interior with natural light and linen textures" class="gallery-image" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-caption-index">01</span>
+              <span class="gallery-caption-text">The Suites</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <div class="gallery-image-wrap">
+              <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?q=80&w=900&auto=format&fit=crop" alt="Golden sunrise over rolling countryside hills" class="gallery-image" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-caption-index">02</span>
+              <span class="gallery-caption-text">The Landscape</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <div class="gallery-image-wrap">
+              <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?q=80&w=900&auto=format&fit=crop" alt="Calm spa setting with natural elements and soft towels" class="gallery-image" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-caption-index">03</span>
+              <span class="gallery-caption-text">The Spa</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stories / Testimonials -->
+    <section class="section section-stories" id="stories" aria-labelledby="stories-heading">
+      <div class="container stories-layout">
+        <div class="stories-intro reveal">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Guest Stories</span></p>
+          <h2 class="section-heading" id="stories-heading">Words that <br><span class="italic">linger softly.</span></h2>
+          <p class="body-text">The most beautiful things our guests take home are not souvenirs, but feelings.</p>
+          <div class="testimonial-controls">
+            <button class="testimonial-btn" id="testimonial-prev" aria-label="Previous story">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M5 12L11 6M5 12L11 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </button>
-            <a class="btn btn-secondary" href="#contact">
-              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
-                <path d="M21 8l-9 6-9-6m0 0v10h18V8M3 8l9-5 9 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <button class="testimonial-btn" id="testimonial-next" aria-label="Next story">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal" aria-live="polite">
+          <div class="testimonial-quote-mark" aria-hidden="true">“</div>
+          <div class="testimonial-viewport">
+            <div class="testimonial-slide is-active" data-slide="0">
+              <p class="testimonial-text">
+                Seren felt like an exhale I didn't know I was holding. The quiet, the light, the kindness in every detail &mdash; it stayed with me long after I left.
+              </p>
+              <div class="testimonial-author">
+                <p class="testimonial-name">Camille Laurent</p>
+                <p class="testimonial-meta">Paris, France</p>
+              </div>
+            </div>
+            <div class="testimonial-slide" data-slide="1">
+              <p class="testimonial-text">
+                A rare place where time seems to slow down. Every morning felt like a gift, and every evening a gentle return to myself.
+              </p>
+              <div class="testimonial-author">
+                <p class="testimonial-name">James Whitmore</p>
+                <p class="testimonial-meta">London, United Kingdom</p>
+              </div>
+            </div>
+            <div class="testimonial-slide" data-slide="2">
+              <p class="testimonial-text">
+                The beauty of Seren is not just in what you see, but in how it makes you feel. Calm, grounded, and completely at peace.
+              </p>
+              <div class="testimonial-author">
+                <p class="testimonial-name">Sofia Ricci</p>
+                <p class="testimonial-meta">Milan, Italy</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-pagination" aria-label="Testimonial position">
+            <span class="testimonial-index" id="testimonial-index">01</span>
+            <span class="testimonial-divider" aria-hidden="true"></span>
+            <span class="testimonial-total">03</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit / CTA -->
+    <section class="section section-visit" id="visit" aria-labelledby="visit-heading">
+      <div class="visit-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1932&auto=format&fit=crop" alt="" class="visit-image" loading="lazy">
+        <div class="visit-overlay"></div>
+      </div>
+      <div class="container visit-inner">
+        <div class="visit-content reveal">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-line" aria-hidden="true"></span><span>Plan Your Visit</span></p>
+          <h2 class="section-heading section-heading-light" id="visit-heading">
+            Your quiet place <br><span class="italic">is waiting.</span>
+          </h2>
+          <p class="visit-lead">
+            Let us help you craft a stay that feels personal, peaceful, and unforgettable. 
+            Reach out and begin your journey to stillness.
+          </p>
+          <div class="visit-details">
+            <div class="visit-detail">
+              <p class="visit-detail-label">Location</p>
+              <p class="visit-detail-value">Val d'Orcia, Tuscany, Italy</p>
+            </div>
+            <div class="visit-detail">
+              <p class="visit-detail-label">Email</p>
+              <p class="visit-detail-value"><a class="visit-link" href="mailto:hello@serenretreat.com">hello@serenretreat.com</a></p>
+            </div>
+            <div class="visit-detail">
+              <p class="visit-detail-label">Phone</p>
+              <p class="visit-detail-value"><a class="visit-link" href="tel:+390577123456">+39 0577 123 456</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="visit-form-wrap reveal">
+          <form class="visit-form" id="inquiry-form" novalidate>
+            <p class="form-title">Request an invitation</p>
+            <p class="form-subtitle">Share a few details and we'll be in touch with you personally.</p>
+            
+            <div class="form-group">
+              <label for="name" class="form-label">Your name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Jane Doe" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email address</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" autocomplete="email" required>
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Your message <span class="form-optional">(optional)</span></label>
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell us about your ideal stay..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-form">
+              <span>Send inquiry</span>
+              <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
-              Get in touch
-            </a>
-          </div>
-
-          <ul class="hero-meta" aria-label="Quick contact details">
-            <li class="meta-item">
-              <span class="meta-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.7" stroke="currentColor" stroke-width="1.6"/></svg>
-              </span>
-              <span>San Francisco, CA</span>
-            </li>
-            <li class="meta-item">
-              <span class="meta-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m4 7 8 7 8-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-              </span>
-              <a href="mailto:alex.morgan@example.com">alex.morgan@example.com</a>
-            </li>
-            <li class="meta-item">
-              <span class="meta-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M8 3 6 7l3 2c1 2 2.5 3.5 4.5 4.5l2-3 4 2-1 3c-.4 1.2-1.6 2-2.9 1.8-6.2-.8-11.1-5.7-11.9-11.9C3.5 4.6 4.3 3.4 5.5 3L8 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-              </span>
-              <a href="tel:+15551234567">(555) 123-4567</a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="hero-visual">
-          <div class="profile-card">
-            <div class="profile-avatar" aria-hidden="true">
-              <svg viewBox="0 0 280 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Portrait illustration">
-                <defs>
-                  <linearGradient id="avatarBg" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" style="stop-color:#dcefe9;stop-opacity:1" />
-                    <stop offset="100%" style="stop-color:#b9d9cf;stop-opacity:1" />
-                  </linearGradient>
-                  <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                    <stop offset="0%" style="stop-color:#2f6f62;stop-opacity:1" />
-                    <stop offset="100%" style="stop-color:#1f4f46;stop-opacity:1" />
-                  </linearGradient>
-                </defs>
-                <rect width="280" height="280" rx="32" fill="url(#avatarBg)"/>
-                <circle cx="140" cy="118" r="52" fill="#f2d6c2"/>
-                <path d="M92 108c4-30 24-50 52-50s46 18 50 48c-10 6-28 10-52 10s-40-3-50-8Z" fill="#5a3e2b"/>
-                <circle cx="124" cy="124" r="4" fill="#3a2f2a"/>
-                <circle cx="156" cy="124" r="4" fill="#3a2f2a"/>
-                <path d="M128 146c8 6 16 6 24 0" stroke="#9a6a5a" stroke-width="3" fill="none" stroke-linecap="round"/>
-                <path d="M70 280c5-52 35-78 70-78s65 26 70 78" fill="url(#shirtGrad)"/>
-                <circle cx="210" cy="70" r="28" fill="#f6f4ef" opacity="0.9"/>
-                <path d="M200 70l7 7 13-15" stroke="#2f6f62" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <div class="profile-card-body">
-              <p class="profile-name">Alex Morgan</p>
-              <p class="profile-role">Frontend Developer &amp; UI Enthusiast</p>
-              <div class="profile-stats">
-                <div class="stat">
-                  <span class="stat-number">7+</span>
-                  <span class="stat-label">Years Exp.</span>
-                </div>
-                <div class="stat">
-                  <span class="stat-number">30+</span>
-                  <span class="stat-label">Projects</span>
-                </div>
-                <div class="stat">
-                  <span class="stat-number">12</span>
-                  <span class="stat-label">Happy Clients</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <a class="scroll-hint" href="#about" aria-label="Scroll to about section">
-        <span>Scroll</span>
-        <svg width="16" height="24" viewBox="0 0 16 24" fill="none" aria-hidden="true"><path d="M8 4v14m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-      </a>
-    </section>
-
-    <!-- About Section -->
-    <section class="section section-alt" id="about" aria-labelledby="about-heading">
-      <div class="container">
-        <div class="section-header">
-          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>About me</p>
-          <h2 class="section-title" id="about-heading">Design-minded developer with a <span class="text-accent">passion for craft</span></h2>
-        </div>
-        <div class="about-grid">
-          <div class="about-text">
-            <p class="lead">
-              I'm a frontend developer based in San Francisco who believes the best digital products
-              are built at the intersection of thoughtful design and clean engineering.
-            </p>
-            <p>
-              Over the past seven years, I've helped startups and established companies ship
-              products that are fast, accessible, and delightful to use. I enjoy collaborating
-              closely with designers and product teams, translating ideas into polished,
-              maintainable code.
-            </p>
-            <p>
-              When I'm not coding, you'll find me exploring coffee shops, reading about design
-              systems, or contributing to open-source projects that make the web a more inclusive place.
-            </p>
-            <div class="about-signature">
-              <div class="signature-mark" aria-hidden="true">
-                <svg width="180" height="56" viewBox="0 0 180 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M8 38c10-2 18-10 24-20 2 10-2 24 6 24 10 0 18-18 26-26-4 12-6 26 4 26 12 0 22-20 30-28-2 10-4 24 6 26 14 2 30-10 44-14 10-2 18 0 24 4" stroke="#2f6f62" stroke-width="2.4" stroke-linecap="round"/>
-                  <path d="M118 44c10 2 22 2 34-2" stroke="#2f6f62" stroke-width="1.8" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <p class="signature-label">Alex Morgan</p>
-            </div>
-          </div>
-          <div class="about-details">
-            <div class="details-card">
-              <h3 class="details-title">Personal Details</h3>
-              <dl class="details-list">
-                <div class="details-row">
-                  <dt>Name</dt>
-                  <dd>Alex Morgan</dd>
-                </div>
-                <div class="details-row">
-                  <dt>Location</dt>
-                  <dd>San Francisco, California</dd>
-                </div>
-                <div class="details-row">
-                  <dt>Email</dt>
-                  <dd><a href="mailto:alex.morgan@example.com">alex.morgan@example.com</a></dd>
-                </div>
-                <div class="details-row">
-                  <dt>Phone</dt>
-                  <dd><a href="tel:+15551234567">(555) 123-4567</a></dd>
-                </div>
-                <div class="details-row">
-                  <dt>Languages</dt>
-                  <dd>English (Native), Spanish (Conversational)</dd>
-                </div>
-                <div class="details-row">
-                  <dt>Availability</dt>
-                  <dd><span class="status-pill"><span class="status-dot" aria-hidden="true"></span>Open to work</span></dd>
-                </div>
-              </dl>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section class="section" id="experience" aria-labelledby="experience-heading">
-      <div class="container">
-        <div class="section-header section-header--row">
-          <div>
-            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Experience</p>
-            <h2 class="section-title" id="experience-heading">A track record of <span class="text-accent">meaningful work</span></h2>
-          </div>
-          <p class="section-lead">From early-stage startups to growing product teams, I've built interfaces that balance user needs with business goals.</p>
-        </div>
-
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-marker" aria-hidden="true">
-              <span class="timeline-dot"></span>
-            </div>
-            <div class="timeline-card">
-              <div class="timeline-top">
-                <div>
-                  <p class="timeline-date">2022 — Present</p>
-                  <h3 class="timeline-role">Senior Frontend Developer</h3>
-                  <p class="timeline-company">
-                    <span class="company-name">Brightwave Studio</span>
-                    <span class="company-location">San Francisco, CA</span>
-                  </p>
-                </div>
-                <span class="timeline-badge">Current</span>
-              </div>
-              <p class="timeline-desc">
-                Lead the frontend architecture for a suite of B2B SaaS products used by over 50,000 customers worldwide.
-              </p>
-              <ul class="timeline-list">
-                <li>Rebuilt the core dashboard using a component-driven approach, reducing page load time by <strong>40%</strong>.</li>
-                <li>Established an accessible design system adopted across 4 product teams.</li>
-                <li>Mentored 3 junior developers and introduced code review practices that improved team velocity.</li>
-              </ul>
-              <div class="tag-row">
-                <span class="tag">React</span>
-                <span class="tag">TypeScript</span>
-                <span class="tag">Design Systems</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-marker" aria-hidden="true">
-              <span class="timeline-dot"></span>
-            </div>
-            <div class="timeline-card">
-              <div class="timeline-top">
-                <div>
-                  <p class="timeline-date">2019 — 2022</p>
-                  <h3 class="timeline-role">Frontend Developer</h3>
-                  <p class="timeline-company">
-                    <span class="company-name">Pixel &amp; Co.</span>
-                    <span class="company-location">Oakland, CA</span>
-                  </p>
-                </div>
-              </div>
-              <p class="timeline-desc">
-                Developed responsive web applications for clients in e-commerce, healthcare, and education sectors.
-              </p>
-              <ul class="timeline-list">
-                <li>Delivered 15+ client projects from concept to launch, consistently meeting deadlines and quality standards.</li>
-                <li>Collaborated with designers to implement pixel-perfect, mobile-first interfaces.</li>
-                <li>Improved site accessibility scores to WCAG AA compliance across key client products.</li>
-              </ul>
-              <div class="tag-row">
-                <span class="tag">Vue.js</span>
-                <span class="tag">JavaScript</span>
-                <span class="tag">SCSS</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-marker" aria-hidden="true">
-              <span class="timeline-dot"></span>
-            </div>
-            <div class="timeline-card">
-              <div class="timeline-top">
-                <div>
-                  <p class="timeline-date">2017 — 2019</p>
-                  <h3 class="timeline-role">Junior Web Developer</h3>
-                  <p class="timeline-company">
-                    <span class="company-name">Greenleaf Media</span>
-                    <span class="company-location">Sacramento, CA</span>
-                  </p>
-                </div>
-              </div>
-              <p class="timeline-desc">
-                Started my career building and maintaining marketing websites and internal tools for a creative agency.
-              </p>
-              <ul class="timeline-list">
-                <li>Built responsive landing pages and email templates that supported major marketing campaigns.</li>
-                <li>Learned the fundamentals of web performance, SEO, and cross-browser compatibility.</li>
-                <li>Worked closely with senior developers to grow my skills in modern JavaScript and CSS.</li>
-              </ul>
-              <div class="tag-row">
-                <span class="tag">HTML/CSS</span>
-                <span class="tag">JavaScript</span>
-                <span class="tag">WordPress</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
-      <div class="container">
-        <div class="section-header section-header--row">
-          <div>
-            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Skills</p>
-            <h2 class="section-title" id="skills-heading">The tools and technologies I <span class="text-accent">work with</span></h2>
-          </div>
-          <p class="section-lead">A balanced mix of technical expertise and collaborative skills that help me build great products with great teams.</p>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-card">
-            <div class="skill-card-header">
-              <div class="skill-card-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M8 9 5 12l3 3M16 9l3 3-3 3M13 7l-2 10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </div>
-              <div>
-                <h3 class="skill-card-title">Frontend Development</h3>
-                <p class="skill-card-sub">Building robust, scalable interfaces</p>
-              </div>
-            </div>
-            <div class="skill-bars">
-              <div class="skill-bar">
-                <div class="skill-bar-top">
-                  <span>HTML5 &amp; Semantic CSS</span>
-                  <span class="skill-bar-value">95%</span>
-                </div>
-                <div class="skill-bar-track" aria-hidden="true"><span class="skill-bar-fill" data-level="95"></span></div>
-              </div>
-              <div class="skill-bar">
-                <div class="skill-bar-top">
-                  <span>JavaScript / TypeScript</span>
-                  <span class="skill-bar-value">92%</span>
-                </div>
-                <div class="skill-bar-track" aria-hidden="true"><span class="skill-bar-fill" data-level="92"></span></div>
-              </div>
-              <div class="skill-bar">
-                <div class="skill-bar-top">
-                  <span>React &amp; Next.js</span>
-                  <span class="skill-bar-value">90%</span>
-                </div>
-                <div class="skill-bar-track" aria-hidden="true"><span class="skill-bar-fill" data-level="90"></span></div>
-              </div>
-              <div class="skill-bar">
-                <div class="skill-bar-top">
-                  <span>Vue.js</span>
-                  <span class="skill-bar-value">82%</span>
-                </div>
-                <div class="skill-bar-track" aria-hidden="true"><span class="skill-bar-fill" data-level="82"></span></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="skill-card">
-            <div class="skill-card-header">
-              <div class="skill-card-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3v3m0 12v3M4.2 7.2l2.1 1.2m11.4 7.2 2.1 1.2M3 12h3m12 0h3M4.2 16.8l2.1-1.2m11.4-7.2 2.1-1.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.7"/></svg>
-              </div>
-              <div>
-                <h3 class="skill-card-title">Design &amp; Quality</h3>
-                <p class="skill-card-sub">Crafting thoughtful user experiences</p>
-              </div>
-            </div>
-            <div class="skill-bars">
-              <div class="skill-bar">
-                <div class="skill-bar-top">
-                  <span>Responsive &amp; Mobile-First Design</span>
-                  <span class="skill-bar-value">95%</span>
-                </div>
-                <div class="skill-bar-track" aria-hidden="true"><span class="skill-bar-fill" data-level="95"></span></div>
-              </div>
-              <div class="skill-bar">
-                <div class="skill-bar-top">
-                  <span>Web Accessibility (WCAG)</span>
-                  <span class="skill-bar-value">90%</span>
-                </div>
-                <div class="skill-bar-track" aria-hidden="true"><span class="skill-bar-fill" data-level="90"></span></div>
-              </div>
-              <div class="skill-bar">
-                <div class="skill-bar-top">
-                  <span>UI/UX &amp; Prototyping (Figma)</span>
-                  <span class="skill-bar-value">85%</span>
-                </div>
-                <div class="skill-bar-track" aria-hidden="true"><span class="skill-bar-fill" data-level="85"></span></div>
-              </div>
-              <div class="skill-bar">
-                <div class="skill-bar-top">
-                  <span>Performance Optimization</span>
-                  <span class="skill-bar-value">88%</span>
-                </div>
-                <div class="skill-bar-track" aria-hidden="true"><span class="skill-bar-fill" data-level="88"></span></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="skill-card skill-card--tags">
-            <div class="skill-card-header">
-              <div class="skill-card-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="m7 8 4-4 4 4M7 16l4 4 4-4M3 12h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </div>
-              <div>
-                <h3 class="skill-card-title">Tools &amp; Workflow</h3>
-                <p class="skill-card-sub">The ecosystem I use every day</p>
-              </div>
-            </div>
-            <ul class="skill-tags" aria-label="Tools and technologies">
-              <li class="skill-tag">Git &amp; GitHub</li>
-              <li class="skill-tag">REST APIs</li>
-              <li class="skill-tag">Node.js</li>
-              <li class="skill-tag">Vite / Webpack</li>
-              <li class="skill-tag">Jest</li>
-              <li class="skill-tag">Tailwind CSS</li>
-              <li class="skill-tag">Sass/SCSS</li>
-              <li class="skill-tag">CI/CD</li>
-              <li class="skill-tag">Agile / Scrum</li>
-              <li class="skill-tag">Jira</li>
-            </ul>
-            <p class="skill-note">I value clean code, thoughtful documentation, and a smooth developer experience just as much as the final product.</p>
-          </div>
-
-          <div class="skill-card skill-card--tags">
-            <div class="skill-card-header">
-              <div class="skill-card-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M17 20v-1a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.7"/><path d="M23 20v-1a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-              </div>
-              <div>
-                <h3 class="skill-card-title">Professional Skills</h3>
-                <p class="skill-card-sub">How I collaborate and lead</p>
-              </div>
-            </div>
-            <ul class="skill-tags" aria-label="Professional skills">
-              <li class="skill-tag">Cross-functional Collaboration</li>
-              <li class="skill-tag">Mentoring</li>
-              <li class="skill-tag">Problem Solving</li>
-              <li class="skill-tag">Communication</li>
-              <li class="skill-tag">Attention to Detail</li>
-              <li class="skill-tag">Time Management</li>
-              <li class="skill-tag">Design Thinking</li>
-              <li class="skill-tag">Stakeholder Presentations</li>
-            </ul>
-            <p class="skill-note">I enjoy working in environments where curiosity is encouraged and good ideas can come from anywhere.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="section" id="projects" aria-labelledby="projects-heading">
-      <div class="container">
-        <div class="section-header section-header--row">
-          <div>
-            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Projects</p>
-            <h2 class="section-title" id="projects-heading">Selected work I'm <span class="text-accent">proud of</span></h2>
-          </div>
-          <p class="section-lead">A few highlights that showcase my approach to building useful, user-friendly digital products.</p>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card">
-            <div class="project-top">
-              <div class="project-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 19h16M6 16V9m6 7V5m6 11v-7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-              </div>
-              <span class="project-label">Web App</span>
-            </div>
-            <h3 class="project-title">Project Atlas</h3>
-            <p class="project-desc">
-              A data-rich analytics dashboard that helps product teams track KPIs in real time. I led the frontend build, focusing on clarity, speed, and an intuitive information hierarchy.
-            </p>
-            <ul class="project-tags" aria-label="Technologies used">
-              <li>React</li>
-              <li>TypeScript</li>
-              <li>D3.js</li>
-            </ul>
-            <div class="project-footer">
-              <span class="project-meta">Role: Lead Frontend Developer</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-top">
-              <div class="project-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3 4 7l8 4 8-4-8-4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m4 12 8 4 8-4M4 17l8 4 8-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </div>
-              <span class="project-label">Design System</span>
-            </div>
-            <h3 class="project-title">Bloom UI</h3>
-            <p class="project-desc">
-              A reusable component library built to unify the look and feel of multiple products. It improved consistency across teams and cut UI development time significantly.
-            </p>
-            <ul class="project-tags" aria-label="Technologies used">
-              <li>Storybook</li>
-              <li>CSS</li>
-              <li>Accessibility</li>
-            </ul>
-            <div class="project-footer">
-              <span class="project-meta">Role: Creator &amp; Maintainer</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-top">
-              <div class="project-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 8h12M6 12h8M6 16h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><rect x="3" y="4" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.7"/></svg>
-              </div>
-              <span class="project-label">Website</span>
-            </div>
-            <h3 class="project-title">Harbor Portfolio</h3>
-            <p class="project-desc">
-              A responsive portfolio website for a creative studio, designed to showcase their work with elegance. Built with performance and storytelling in mind, achieving a 98 Lighthouse score.
-            </p>
-            <ul class="project-tags" aria-label="Technologies used">
-              <li>HTML/CSS</li>
-              <li>JavaScript</li>
-              <li>Animation</li>
-            </ul>
-            <div class="project-footer">
-              <span class="project-meta">Role: Frontend Developer</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Education Section -->
-    <section class="section section-alt" id="education" aria-labelledby="education-heading">
-      <div class="container">
-        <div class="section-header">
-          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Education</p>
-          <h2 class="section-title" id="education-heading">The foundation behind <span class="text-accent">my work</span></h2>
-        </div>
-
-        <div class="education-layout">
-          <article class="education-card education-card--main">
-            <p class="edu-badge">Bachelor's Degree</p>
-            <h3 class="edu-degree">B.S. in Computer Science</h3>
-            <p class="edu-school">University of California, Davis</p>
-            <p class="edu-date">2013 — 2017</p>
-            <p class="edu-desc">
-              Built a strong foundation in computer science fundamentals while discovering a passion for human-computer interaction and web technologies.
-            </p>
-            <ul class="edu-highlights">
-              <li>Graduated with Honors (GPA: 3.7/4.0)</li>
-              <li>Relevant coursework: Human-Computer Interaction, Web Development, Data Structures, Software Engineering</li>
-              <li>Teaching Assistant for Introduction to Web Programming</li>
-            </ul>
-          </article>
-
-          <article class="education-card">
-            <h3 class="cert-title">Certifications &amp; Learning</h3>
-            <div class="cert-list">
-              <div class="cert-item">
-                <div class="cert-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/></svg>
-                </div>
-                <div>
-                  <p class="cert-name">Professional Frontend Developer</p>
-                  <p class="cert-meta">Meta &middot; 2021</p>
-                </div>
-              </div>
-              <div class="cert-item">
-                <div class="cert-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/></svg>
-                </div>
-                <div>
-                  <p class="cert-name">Web Accessibility Specialist</p>
-                  <p class="cert-meta">IAAP &middot; 2022</p>
-                </div>
-              </div>
-              <div class="cert-item">
-                <div class="cert-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/></svg>
-                </div>
-                <div>
-                  <p class="cert-name">Google UX Design Certificate</p>
-                  <p class="cert-meta">Google &middot; 2023</p>
-                </div>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="section" id="contact" aria-labelledby="contact-heading">
-      <div class="container">
-        <div class="section-header section-header--row">
-          <div>
-            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Contact</p>
-            <h2 class="section-title" id="contact-heading">Let's build something <span class="text-accent">great together</span></h2>
-          </div>
-          <p class="section-lead">I'm open to full-time roles, freelance projects, and collaborations. Feel free to reach out.</p>
-        </div>
-
-        <div class="contact-grid">
-          <div class="contact-card">
-            <p class="contact-intro">
-              Whether you have a project in mind, a question, or just want to say hello, my inbox is always open. I'll do my best to get back to you!
-            </p>
-
-            <ul class="contact-list">
-              <li class="contact-item">
-                <span class="contact-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m4 7 8 7 8-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-                </span>
-                <div>
-                  <span class="contact-label">Email</span>
-                  <a class="contact-value" href="mailto:alex.morgan@example.com">alex.morgan@example.com</a>
-                </div>
-              </li>
-              <li class="contact-item">
-                <span class="contact-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M8 3 6 7l3 2c1 2 2.5 3.5 4.5 4.5l2-3 4 2-1 3c-.4 1.2-1.6 2-2.9 1.8-6.2-.8-11.1-5.7-11.9-11.9C3.5 4.6 4.3 3.4 5.5 3L8 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-                </span>
-                <div>
-                  <span class="contact-label">Phone</span>
-                  <a class="contact-value" href="tel:+15551234567">(555) 123-4567</a>
-                </div>
-              </li>
-              <li class="contact-item">
-                <span class="contact-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.7" stroke="currentColor" stroke-width="1.6"/></svg>
-                </span>
-                <div>
-                  <span class="contact-label">Location</span>
-                  <span class="contact-value">San Francisco, California</span>
-                </div>
-              </li>
-            </ul>
-
-            <div class="contact-socials" aria-label="Social links">
-              <a class="social-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9v9M6 6v.01M10 18v-5.5c0-1.5 1-2.5 2.5-2.5S15 11 15 12.5V18M10 9v9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-              </a>
-              <a class="social-link" href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 19c-4 1-4-2-5.5-2.5M14.5 21v-3.5c0-1 .1-1.4-.5-2 2 0 4-.5 4-4.5a3.5 3.5 0 0 0-1-2.5 3.2 3.2 0 0 0-.1-2.5S16.1 5.8 14.5 7a9.2 9.2 0 0 0-5 0C7.9 5.8 7.1 6 7.1 6a3.2 3.2 0 0 0-.1 2.5 3.5 3.5 0 0 0-1 2.5c0 4 2 4.5 4 4.5-.4.4-.6 1-.5 2V21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </a>
-              <a class="social-link" href="https://dribbble.com/" target="_blank" rel="noopener noreferrer" aria-label="Dribbble profile">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/><path d="M4.5 9.5c4.5 1 10.5.5 14.5-2M8 19.5c2-4 5.5-7.5 10.5-9M10 4.2c2.5 2.8 4.5 6.2 5.5 11.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-              </a>
-            </div>
-          </div>
-
-          <div class="contact-form-wrap">
-            <form class="contact-form" id="contact-form" novalidate>
-              <div class="form-row">
-                <div class="form-field">
-                  <label for="name">Your name</label>
-                  <input type="text" id="name" name="name" autocomplete="name" placeholder="Jane Smith" required>
-                </div>
-                <div class="form-field">
-                  <label for="email">Email address</label>
-                  <input type="email" id="email" name="email" autocomplete="email" placeholder="jane@example.com" required>
-                </div>
-              </div>
-              <div class="form-field">
-                <label for="subject">Subject</label>
-                <input type="text" id="subject" name="subject" placeholder="Project inquiry" required>
-              </div>
-              <div class="form-field">
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" placeholder="Tell me a bit about your project or opportunity..." required></textarea>
-              </div>
-              <div class="form-actions">
-                <button type="submit" class="btn btn-primary">
-                  <span>Send message</span>
-                  <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </button>
-                <p class="form-note">This demo form opens your email app.</p>
-              </div>
-              <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
-            </form>
-          </div>
+            </button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
         </div>
       </div>
     </section>
@@ -705,23 +378,51 @@
 
   <!-- Footer -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="brand-mark" aria-hidden="true">AM</span>
-        <div>
-          <p class="footer-name">Alex Morgan</p>
-          <p class="footer-tagline">Senior Frontend Developer</p>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-mark" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C12 2 14.5 7 14.5 10.5C14.5 12.9853 13.3807 14 12 14C10.6193 14 9.5 12.9853 9.5 10.5C9.5 7 12 2 12 2Z" fill="currentColor" fill-opacity="0.9"/>
+              <path d="M5 14.5C7.5 12 10 12.5 12 14.5C14 12.5 16.5 12 19 14.5C19 18.0899 15.866 21 12 21C8.13401 21 5 18.0899 5 14.5Z" fill="currentColor" fill-opacity="0.55"/>
+            </svg>
+          </div>
+          <p class="footer-brand-name">Seren</p>
+          <p class="footer-tagline">A sanctuary for mindful living.</p>
+        </div>
+
+        <div class="footer-nav">
+          <div class="footer-col">
+            <p class="footer-heading">Explore</p>
+            <ul class="footer-links">
+              <li><a href="#philosophy">Philosophy</a></li>
+              <li><a href="#experiences">Experiences</a></li>
+              <li><a href="#retreat">The Retreat</a></li>
+              <li><a href="#stories">Stories</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">Connect</p>
+            <ul class="footer-links">
+              <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+              <li><a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Pinterest</a></li>
+              <li><a href="mailto:hello@serenretreat.com">Email us</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">Visit</p>
+            <ul class="footer-links footer-links-plain">
+              <li>Val d'Orcia</li>
+              <li>Tuscany, Italy</li>
+              <li class="footer-spacer"><a href="tel:+390577123456">+39 0577 123 456</a></li>
+            </ul>
+          </div>
         </div>
       </div>
-      <div class="footer-right">
-        <ul class="footer-links" aria-label="Footer navigation">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-        <p class="footer-copy">&copy; <span id="footer-year"></span> Alex Morgan. <span>Designed &amp; built with care.</span></p>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; <span id="footer-year"></span> Seren Retreat. All rights reserved.</p>
+        <p class="footer-note">Crafted with care for the quiet moments.</p>
       </div>
     </div>
   </footer>
